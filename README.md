@@ -1,16 +1,50 @@
-## Hi there 👋
+ 🌸 nanami
 
-<!--
-**inagawa-nanami/inagawa-nanami** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+こんにちは！  
+福岡市でWebサイト制作とシステム開発の企画営業をしている **nanami** です。
 
-Here are some ideas to get you started:
+職業訓練校でプログラミングを学び、  
+現在は個人で「つくる × 伝える」をテーマに活動しています。  
+マーケティングの知識も活かしながら、  
+お客様の“伝えたい想い”をどう形にすれば届くかを一緒に考え、  
+企画段階から制作までをトータルでサポートしています🌈
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💻 Skills
+
+- **バックエンド**: Java / Servlet / Spring Boot  
+- **データベース**: MySQL  
+- **フロントエンド**: HTML / CSS / JavaScript  
+- **その他ツール**: Git / GitHub / Eclipse / VS Code / VBA    
+
+---
+
+### 🎨 興味・関心
+
+Web制作、アプリ開発、デザイン、マーケティング。  
+「見た目がきれい」だけじゃなく、「成果につながる」設計を意識しています🌷  
+バックエンドもフロントも触れる“なんでも屋さん”的存在を目指して奮闘中！
+
+---
+
+### 🚀 制作物（GitHubに公開中）
+
+- 🍜 **ラーメンレビューアプリ**  
+- 🎬 **二人専用映画評価アプリ**  
+
+
+---
+
+### 🌼 一言
+
+仕事もコードも「楽しく、丁寧に」。  
+マーケティングの視点を持って、  
+“作って終わり”ではなく“成果が出るサイト”を一緒に考えます💭  
+コーヒー片手に設計書を眺めてる時間がいちばん落ち着きます☕  
+新しいことを学びながら、今日もコツコツ成長中。
+
+---
+
+📫 **お問い合わせ・お仕事のご相談**  
+お気軽に[メール](inagawa-nanami@gmail.com)からどうぞ。
